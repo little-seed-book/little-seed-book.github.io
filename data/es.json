@@ -1,0 +1,1166 @@
+{
+"lang": "es",
+"name": "Español",
+"title": "Semillita, sin prisa",
+"subtitle": "Cuaderno de hábitos en familia, de 1 a 18 años",
+"tag": "Del «hazlo conmigo» al «ya lo hago yo». Un lugar para anotar las pequeñas cosas del camino.",
+"cats": {
+"健康": "Salud",
+"自理": "Autonomía",
+"學習": "Aprender",
+"人際": "Los demás",
+"情緒": "Emociones",
+"數位": "Pantallas",
+"安全": "Seguridad",
+"自主": "Decidir"
+},
+"grp": {
+"D": "Le toca al adulto",
+"S": "Hablar de seguridad"
+},
+"marks": [
+[
+"J",
+"Juntos",
+"Empieza el adulto, o empiezan juntos"
+],
+[
+"A",
+"Con aviso",
+"Tú avisas y tu hijo o hija lo hace"
+],
+[
+"S",
+"Sin ayuda",
+"Se acuerda y empieza por su cuenta"
+]
+],
+"ui": {
+"pick": "¿Qué edad tiene tu hijo o hija?",
+"start": "Elige una edad",
+"book": "Descarga el libro (PDF)",
+"bookd": "64 páginas en A4, con espacio para escribir a mano",
+"dl": "Descargar PDF",
+"ages": "Edades",
+"habits": "hábitos",
+"idea": "Primero, la idea",
+"research": "Qué dicen los estudios",
+"list": "La lista de hábitos",
+"all": "Todos",
+"good": "Para qué sirve",
+"how": "Cómo empezar",
+"track": "Cuatro semanas",
+"note": "Una nota breve",
+"began": "Empezamos el",
+"talked": "Lo hablamos el",
+"said": "Qué dijo, o qué acordamos",
+"tap": "Toca un círculo para marcar el día: J juntos, A con aviso, S sin ayuda. Sigue tocando para cambiarlo o dejarlo vacío.",
+"saved": "Tus notas se quedan en este navegador y en este dispositivo. Nosotros no las vemos.",
+"clear": "Borrar mis notas",
+"clearq": "Toca otra vez para borrarlo todo",
+"usedin": "Va con",
+"src": "Fuentes",
+"find": "La semillita está escondida en este dibujo. ¿La encuentras?",
+"why": "Por qué existe este libro",
+"method": "Cómo se forma un hábito",
+"long": "¿Cuánto se tarda?",
+"numbers": "Cifras de salud para tener a mano",
+"sleep": "Sueño en 24 horas",
+"move": "Actividad",
+"age": "Edad",
+"safe": "Dientes, ojos, pantallas y seguridad",
+"hard": "Para los días difíciles",
+"refs": "Referencias",
+"zh": "(en chino)",
+"print": "Imprimir esta lista",
+"done": "empezados",
+"top": "Volver arriba",
+"language": "Idioma",
+"nopdf": "El PDF no se puede descargar desde esta vista. Abre la página con tu cuenta de Claude o pide el archivo a quien te la envió.",
+"free": "Gratis para que las familias lo usen y lo compartan.",
+"marked": "días marcados"
+},
+"intro": [
+"Buena parte del día de un niño funciona por hábitos: a qué hora duerme, si hay teléfonos en la mesa, si ante algo difícil lo intenta o lo deja. Lo que se repite mucho tiempo acaba siendo su manera de vivir.",
+"Eso ya lo sabemos todos los padres y madres. Lo difícil es que hay muchos hábitos y no se sabe por dónde empezar. Y cuando por fin empiezas, a las dos semanas se ha olvidado.",
+"Este libro divide de 1 a 18 años en seis etapas y reúne 93 buenos hábitos. De cada uno verás para qué sirve, cómo empezar y un espacio para anotar cómo va."
+],
+"evh": "La infancia se nota muchos años después",
+"ev": [
+[
+"32 años",
+"En Nueva Zelanda siguieron a unos mil niños hasta los 32 años. A quienes de pequeños les costaba menos esperar y contenerse solía irles mejor de adultos en salud y en dinero.",
+3
+],
+[
+"170 estudios",
+"Una revisión reunió 170 estudios sobre las rutinas diarias. Tener rutinas estables iba de la mano de muchos aspectos del desarrollo infantil.",
+4
+],
+[
+"Nacidos en 1970",
+"Un estudio británico siguió hasta la edad adulta a niños nacidos en 1970. Los que tuvieron una infancia emocionalmente más tranquila solían estar más satisfechos con su vida.",
+1
+]
+],
+"evn": "Estos estudios muestran cosas que suelen ir juntas. No garantizan un resultado, ni significan que ya sea tarde.",
+"goalh": "Cuatro cosas que puedes hacer con este libro",
+"goals": [
+[
+"Ver qué importa a esta edad",
+"Salud, autonomía, aprender, los demás, emociones, pantallas y seguridad: 15 o 16 hábitos por etapa, de un vistazo."
+],
+[
+"Saber cuál es el primer paso",
+"Cada hábito trae tres cosas pequeñas para probar hoy."
+],
+[
+"Saber por qué vale la pena",
+"Antes de la lista van la idea y los estudios. Compártelos en casa para que todos lo hagan igual."
+],
+[
+"Ver los cambios",
+"De hacerlo juntos, a un aviso, a hacerlo sin ayuda. Vuelve a mirar dentro de seis meses."
+]
+],
+"orderh": "Ve a la edad de tu hijo o hija y lee en este orden",
+"order": [
+[
+"La idea",
+"Qué hace el adulto en esta etapa, cómo practicar y qué no hay que apurar."
+],
+[
+"Los estudios",
+"Los principales para esa edad: a qué niños estudiaron y qué encontraron."
+],
+[
+"La lista completa",
+"Todos los hábitos por categorías. Marca dos veces al año cómo van."
+],
+[
+"De uno en uno",
+"Para qué sirve, cómo empezar y dónde anotar. Elige solo uno."
+]
+],
+"noteh": "Antes de empezar",
+"notes": [
+"Las edades son orientativas. Cada niño va a su ritmo: mira también la etapa anterior o la siguiente.",
+"Lo marcado como «le toca al adulto» o «hablar de seguridad» es cosa de los mayores, no una obligación del niño.",
+"Los hábitos y los pasos son sugerencias de la edición. Donde veas un número entre corchetes, la fuente está al final. Algunas pautas de salud vienen de Taiwán; consulta también las de tu país."
+],
+"mh": "Cómo se forma un hábito",
+"msub": "Estos cinco pasos sirven a cualquier edad.",
+"steps": [
+[
+"Elige solo uno",
+"El que más problemas les da ahora, o el que quiera probar tu hijo o hija.",
+[]
+],
+[
+"Engánchalo a algo que ya hacen cada día",
+"«Después de cenar, preparo la mochila». Un análisis de 42 estudios encontró que los niños que deciden de antemano cuándo harán algo lo cumplen más.",
+[
+17
+]
+],
+[
+"Que el primer intento sea pequeño",
+"Meter un libro. Cepillarse unos segundos. Cuando salga bien, se añade más.",
+[]
+],
+[
+"Retírate poco a poco",
+"Primero lo hacen juntos, luego solo avisas y al final esperas a que se acuerde.",
+[]
+],
+[
+"Anótalo y di lo que has visto",
+"Quien registra su avance suele alcanzar más sus metas. Di lo que hizo: «Le diste la vuelta y lo intentaste otra vez». Los niños que oyen a menudo este tipo de elogio tienden a creer, años después, que la capacidad se puede entrenar.",
+[
+6,
+7
+]
+]
+],
+"long": "Depende mucho de cada persona. En un estudio británico con adultos, un hábito nuevo tardó entre 18 y 254 días, y saltarse un día apenas importó. En niños todavía no se sabe. Si lo dejan unos días, sigan desde hoy.",
+"health": [
+[
+"1–2",
+"11–14 horas",
+"Al menos 180 minutos al día de cualquier movimiento"
+],
+[
+"3–4",
+"10–13 horas",
+"Al menos 180 minutos al día; 60 de ellos, que le hagan respirar más fuerte"
+],
+[
+"5",
+"10–13 horas",
+"Al menos 60 minutos al día de media, de intensidad moderada a alta"
+],
+[
+"6–12",
+"9–12 horas",
+"Al menos 60 minutos al día de media, de intensidad moderada a alta"
+],
+[
+"13–17",
+"8–10 horas",
+"Al menos 60 minutos al día de media, de intensidad moderada a alta"
+],
+[
+"18",
+"8–10 horas",
+"150–300 minutos a la semana moderados, o 75–150 intensos, y fuerza 2 días"
+]
+],
+"hn": "De 1 a 5 años, el sueño incluye las siestas. De 5 a 17, la mayor parte debe ser ejercicio aeróbico, con actividad intensa y trabajo de músculos y huesos al menos 3 días por semana. Caminar o jugar cuenta cuando hace respirar más fuerte. Si duerme mal durante mucho tiempo, tiene una lesión o necesidades especiales, pregunta al médico qué le conviene.",
+"safe": [
+[
+"Pantallas",
+"1 año: no se recomienda sentarlo ante una pantalla. De 2 a 4: como máximo 1 hora al día; cuanto menos, mejor. Más grandes: acuerden en familia cuándo se apagan y dónde se cargan.",
+[
+30
+]
+],
+[
+"Dientes",
+"Cepilla tú desde el primer diente y nunca te saltes la noche. Pasta con al menos 1000 ppm de flúor: un grano de arroz antes de los 3 años, un guisante de los 3 a los 6.",
+[
+29
+]
+],
+[
+"Ojos",
+"Tras 30 minutos mirando de cerca, 10 de descanso. Traten de llegar a 120 minutos al día al aire libre.",
+[
+33
+]
+],
+[
+"En la carretera",
+"La silla infantil adecuada en todos los viajes. Siempre cinturón o casco. Nunca subir con alguien que ha bebido.",
+[
+37,
+40
+]
+],
+[
+"Fotos íntimas",
+"No enviarlas ni reenviarlas. Si hay amenazas, guardar los mensajes, contárselo a un adulto de confianza y pedir ayuda pronto.",
+[
+39
+]
+],
+[
+"Ánimo bajo",
+"Si afecta la escuela, el sueño o el día a día, habla con el orientador escolar o con un médico. Si habla de hacerse daño o de hacérselo a alguien, busca ayuda enseguida. Ante un peligro inmediato, llama al número de emergencias de tu país.",
+[
+34
+]
+]
+],
+"hard": [
+[
+"Cuando te dan ganas de dejarlo",
+"La semillita se cayó. Se quedó tumbada un rato, mirando el cielo. Tú también puedes descansar. El día que te acuerdes, sigan desde ahí.",
+[]
+],
+[
+"Cuando acabas de gritar",
+"«Iba con prisa y te hablé muy fuerte. Perdón». Y para. Si quiere hablar, escucha. Si los dos siguen enojados, déjenlo para más tarde.",
+[]
+],
+[
+"Cuando sientes que vas a perder el control",
+"Para y comprueba que tu hijo o hija está a salvo. Pide a un adulto de confianza que te releve. Si estás a solas con un niño pequeño, déjalo en un lugar seguro donde puedas verlo y respira despacio. Si te pasa a menudo, habla con un profesional.",
+[
+35,
+36
+]
+]
+],
+"disc": "Los resúmenes se basan en los estudios, sus resúmenes y fuentes oficiales. Las escenas familiares están escritas para este libro; no son casos reales. Es información general sobre crianza. Si te preocupa el sueño, la comida, las emociones o el desarrollo de tu hijo o hija, consulta al pediatra o a otro profesional.",
+"ages": [
+{
+"age": "1–3 años",
+"lead": "El adulto va delante",
+"sub": "Dormir, comer, hablar: primero te imitan",
+"title": "Señala algo,<br>tú respondes",
+"story": [
+"Hay un perro en el semáforo. Tu peque lo señala y tú miras. «¡Qué perro blanco tan grande!»",
+"Te mira y dice: «Guau». Tú también le dices guau.",
+"El semáforo sigue en rojo y ya tuvieron toda una conversación."
+],
+"mean": "En estos tres años aprende de ti a dormir, a hablar y a usar las manos. Tú vas delante y tu peque te sigue.",
+"idea": [
+"Muéstrale cómo se hace y luego háganlo tomados de la mano. La autodisciplina llegará mucho después. Que te imite ya es mucho.",
+"Una cosa cada vez, unos minutos. Siempre después de lo mismo: tras el baño, los dientes.",
+"Hoy le sale y mañana no. Es normal: todavía está aprendiendo."
+],
+"res": [
+[
+"El mismo orden al acostarse: mejor sueño en tres semanas",
+"En Estados Unidos repartieron al azar en dos grupos a 405 madres con hijos de 7 meses a 3 años. Un grupo siguió cada noche el mismo orden; el otro, lo de siempre. A las tres semanas, los niños con rutina se dormían antes y se despertaban menos, y sus madres estaban de mejor ánimo. El otro grupo casi no cambió."
+],
+[
+"Conversar a los dos años se nota diez años después",
+"Investigadores de Estados Unidos grabaron días enteros de 146 niños pequeños, una vez al mes durante seis meses, y contaron los turnos de conversación. Diez años después les hicieron pruebas. Los que más conversaban entre los 18 y los 24 meses solían entender mejor el lenguaje y tener más vocabulario. Es un seguimiento, así que quizá no todo se deba a hablar."
+],
+[
+"Si el adulto aprende a leer con ellos, los niños hablan más",
+"Un análisis reunió 19 ensayos aleatorios con 2594 niños, de entre 1 y 6 años de media. Cuando los adultos aprendieron a compartir cuentos ilustrados, los niños mejoraron un poco en lo que dicen y en lo que entienden. Con una o dos sesiones, el efecto fue mínimo."
+],
+[
+"Ver esforzarse a un adulto les anima a insistir",
+"En el MIT participaron 262 bebés de unos 15 meses. Unos vieron a un adulto luchar para abrir una caja; otros, abrirla a la primera. Ante un juguete difícil, los que habían visto el esfuerzo lo intentaron más veces. El estudio solo miró ese momento; no se sabe cuánto dura."
+]
+],
+"hab": [
+[
+"El mismo orden al acostarse",
+"Sabe que toca dormir y se levanta menos.",
+"Baño, dientes, cuento y luz apagada, cada noche",
+"Di lo que viene: «Dientes y luego un cuento»",
+"¿Llegan tarde? Cuento corto, mismo orden"
+],
+[
+"Dormir lo suficiente",
+"Si duerme bien, hay más energía y menos rabietas.",
+"1–2 años: 11–14 horas. 3 años: 10–13",
+"Las siestas cuentan",
+"Despiértalo a una hora parecida cada día"
+],
+[
+"Correr y saltar mucho",
+"Gana equilibrio y duerme mejor.",
+"Al menos 180 minutos al día, a ratos",
+"Desde los 3 años, 60 de ellos, respirando fuerte",
+"Escaleras, burbujas y parque también cuentan"
+],
+[
+"Cepíllale tú los dientes",
+"Las caries duelen y no dejan comer ni dormir bien.",
+"Desde el primer diente; nunca saltes la noche",
+"Con flúor: un grano de arroz; desde los 3, un guisante",
+"Deja que empiece y luego sigues tú"
+],
+[
+"Sentarse a comer",
+"Se atraganta menos y nota cuándo está lleno.",
+"La misma silla; bien sentado, y a comer",
+"¿Quiere bajar? «¿Ya estás lleno?»",
+"Si dice que sí, se recoge hasta la próxima comida"
+],
+[
+"Su cuchara, sus calcetines",
+"Al intentarlo descubre que puede.",
+"Pasa tú el talón; el resto, tu peque",
+"Si no puede, espera a que te mire",
+"¿Se cae la comida? La limpian juntos"
+],
+[
+"Lavarse las manos juntos",
+"Con manos limpias se enferma menos.",
+"Antes de comer, tras el baño y al llegar",
+"Hagan espuma lo que dura una canción corta",
+"Pon un banquito junto al lavabo"
+],
+[
+"Probar el orinal",
+"Si está listo, se resiste menos.",
+"Espera a que aguante seco y sepa avisar",
+"Un ratito después de comer y antes de dormir",
+"¿Se moja? Se cambia, sin regañar"
+],
+[
+"Los juguetes vuelven a casa",
+"Recogidos hoy, fáciles de encontrar mañana.",
+"La cesta, justo donde juega",
+"Tú metes uno y le das otro",
+"El resto lo recoges tú"
+],
+[
+"Un cuento juntos cada día",
+"Oye palabras que no salen al charlar.",
+"Tres o cuatro libros a su alcance",
+"Que pase las páginas; hablen de lo que señale",
+"¿Otra vez el mismo? Pues otra vez"
+],
+[
+"Dice algo y tú contestas",
+"Si le responden, quiere decir más.",
+"Habla de lo que está mirando",
+"«¡Coche!» «Sí, un coche rojo»",
+"Luego espera. Es su turno"
+],
+[
+"Saludar",
+"Viéndote aprende qué hacer con la gente.",
+"Di tú primero «Buenos días»",
+"Con la mano basta; no le obligues a hablar",
+"Al irse, digan adiós juntos"
+],
+[
+"Por turnos",
+"Saber esperar es empezar a jugar juntos.",
+"Rueda la pelota y espera a que vuelva",
+"«Me toca a mí, te toca a ti»",
+"¿No quiere compartir? Cambien de juego"
+],
+[
+"Ponerle nombre a lo que siente",
+"De tanto oírlo, un día sabrá decirlo.",
+"«Se cayó la torre. Pareces enojado»",
+"Un abrazo, o esperas a su lado",
+"Con calma, recogen las piezas"
+],
+[
+"Las pantallas las decides tú",
+"Menos pantalla: más correr, dormir y hablar.",
+"1 año: no se recomienda sentarlo ante una pantalla",
+"2–3 años: máximo 1 hora; menos es mejor",
+"Si ven algo, juntos y comentando"
+],
+[
+"De la mano y con su silla",
+"Aún no ve el peligro. Te toca a ti.",
+"En calles y estacionamientos, siempre de la mano",
+"La silla adecuada en todos los viajes",
+"En cocina, balcón y agua, no te alejes"
+]
+]
+},
+{
+"age": "4–6 años",
+"lead": "El adulto acompaña",
+"sub": "Quiere hacerlo todo y te necesita cerca",
+"title": "«¡Yo solo!<br>¡Yo sola!»",
+"story": [
+"Faltan cinco minutos para salir. Mete el primer botón en el segundo ojal, mira hacia abajo y vuelve a empezar.",
+"Tu mano ya está a medio camino.",
+"«Yo hago los de arriba y tú el último. ¿De acuerdo?»"
+],
+"mean": "Quiere hacerlo todo y a menudo se enoja a la mitad. Son años para ayudarle a terminar las cosas y a decir lo que siente.",
+"idea": [
+"Quédate cerca y divídelo en partes pequeñas. Tú haces las primeras; la última es suya.",
+"Dibújenlo, péguenlo en la pared y háganlo a la misma hora. Avisa un poco antes.",
+"Lento y torcido es normal. Si está enojado, primero acompáñalo; ya le enseñarás luego."
+],
+"res": [
+[
+"Con rutinas estables se adaptan mejor",
+"En Estados Unidos compararon datos de 2353 niños a los 3 y a los 5 años. Los que mantuvieron sus rutinas estaban mejor que los que las fueron perdiendo: en atención, emociones y trato con los demás. Respondieron los padres, así que solo muestra una relación."
+],
+[
+"Ayudar en casa de pequeños, más confianza en tercero",
+"Un estudio siguió a 9971 niños en Estados Unidos. Los padres dijeron cuánto ayudaban en casa durante preescolar; en tercero respondieron los propios niños. Los que más ayudaban se sentían mejor con sus amigos, con los estudios y con su vida. Es una relación, no una prueba."
+],
+[
+"Si el adulto lo hace por ellos, se rinden antes",
+"Dieron rompecabezas difíciles a 150 niños de 4 y 5 años. A unos, el adulto les dijo pronto «Te ayudo» y lo terminó. Otros recibieron pistas, o nada. Con el siguiente juguete, aquellos a quienes se lo habían hecho se rindieron antes."
+],
+[
+"Quien sabe calmarse va mejor en la escuela",
+"Una revisión reunió 150 estudios y más de 210 000 personas. Los niños que antes de primaria manejaban mejor sus emociones y su conducta solían implicarse más en clase, llevarse mejor con los demás y sacar mejores notas. Se midió la capacidad, no qué forma de enseñarla funciona mejor."
+]
+],
+"hab": [
+[
+"Días parecidos entre sí",
+"Si sabe qué viene, se discute menos.",
+"Fija primero la hora de levantarse y acostarse",
+"Que dibuje el orden de la noche y lo pegue",
+"Avisa: «Cinco minutos más»"
+],
+[
+"Dormir lo suficiente",
+"Llega a la escuela con energía y mejor humor.",
+"4–5 años: 10–13 horas, con siesta incluida",
+"Desde los 6: 9–12 horas",
+"¿Trasnochó? Se levanta a la hora de siempre"
+],
+[
+"Jugar fuera cada día",
+"Correr ayuda a dormir, y la luz, a los ojos.",
+"Al salir de la escuela, un rato de parque",
+"Después de cenar, un paseo corto",
+"Sumen 120 minutos al día"
+],
+[
+"Se cepilla y tú repasas",
+"Su mano aún no llega bien a las muelas.",
+"Empieza tu peque y luego repasas todo",
+"Un guisante de pasta, 1000 ppm de flúor o más",
+"Pide al dentista que les enseñe a usar el hilo"
+],
+[
+"No olvidar las revisiones",
+"Ojos y dientes: cuanto antes, más fácil.",
+"Pide la próxima cita antes de salir",
+"Márquenla juntos en el calendario",
+"El día antes, cuéntale qué le harán"
+],
+[
+"La ropa, la noche anterior",
+"Sin prisas por la mañana, y elige algo.",
+"Enséñale dos y que escoja una",
+"En la silla, con los calcetines",
+"La botella de agua, junto a la mochila"
+],
+[
+"El último botón es suyo",
+"Si termina una vez, se atreve otra.",
+"Empiecen a vestirse diez minutos antes",
+"Una sola pista: «Busca el primer ojal»",
+"Tú los primeros; el último, tu peque"
+],
+[
+"Una ayuda para la familia",
+"A todos les sirve y se siente útil.",
+"Poner cubiertos, regar, emparejar calcetines",
+"La primera vez, juntos",
+"Después es suya. Con un aviso basta"
+],
+[
+"Adivinar el cuento",
+"Piensa mientras escucha y lo dice en voz alta.",
+"Antes de pasar la hoja: «¿Quién hay detrás?»",
+"Acepta todo: «¿Sí? A ver»",
+"¿No aguanta? Pasen la página"
+],
+[
+"Se guarda y luego otra cosa",
+"Se acaba una cosa y empieza otra.",
+"El rompecabezas, primero a su caja",
+"Un lugar para dibujos sin terminar",
+"Recoge tú también"
+],
+[
+"¿A quién le toca?",
+"A quien sabe esperar lo vuelven a invitar.",
+"Antes de jugar, decidan quién empieza",
+"Pasa el dado al siguiente",
+"¿Pierde y llora? Pausa, y siguen"
+],
+[
+"Pedir perdón y ayudar",
+"Hacer algo alivia al otro.",
+"«Perdona. ¿Te ayudo a montarlo?»",
+"¿No le sale? Que empiece por ayudar",
+"Haz lo mismo cuando te equivoques tú"
+],
+[
+"Enojado: parar y luego hablar",
+"Al parar, puede contar qué pasó.",
+"Si pega o tira cosas, primero apártalo",
+"Dilo tú: «Querías mucho ese carrito, ¿no?»",
+"Con calma, piensen qué hacer"
+],
+[
+"Acordar cuándo hay pantalla",
+"Con hora fija se negocia menos.",
+"Decidan qué se ve y cuántos episodios",
+"Contigo; nunca al comer ni antes de dormir",
+"4 años: máximo 1 hora; menos es mejor"
+],
+[
+"Puede decir no a un abrazo",
+"Sabe que su cuerpo es suyo y se atreve a hablar.",
+"«Si no te gusta, di que no»",
+"La familia también pregunta antes",
+"«Puedes contármelo después, cuando sea»"
+]
+]
+},
+{
+"age": "7–9 años",
+"lead": "Le das el empujón y sueltas",
+"sub": "Empieza la escuela y hay más que recordar",
+"title": "Tú empiezas,<br>ellos siguen",
+"story": [
+"La agenda está abierta en la mesa, llena de restos de borrador. Pasaste varias veces y sigue en la primera línea.",
+"«Esta palabra la borré tres veces».",
+"«¿Cuál? A ver»."
+],
+"mean": "En primaria, de golpe hay mucho que recordar. Ayúdale a empezar y deja que siga.",
+"idea": [
+"Ayúdale a arrancar y apártate. Avisa una vez y espera a que se mueva.",
+"Engancha lo nuevo a algo fijo, como preparar la mochila después de cenar. Que lo diga en voz alta.",
+"No compares con los compañeros. Si se le olvida, piensen juntos cómo acordarse la próxima vez."
+],
+"res": [
+[
+"Decidir «cuándo» ayuda a hacerlo",
+"Un análisis reunió 42 estudios y 12 957 niños, de casi 11 años de media. Los que acordaban antes «cuando pase esto, haré aquello» cumplían más lo que se proponían, sobre todo los pequeños. Los resultados variaron entre estudios, pero de media ayudó."
+],
+[
+"Leer por gusto se nota en la adolescencia",
+"Investigadores del Reino Unido y China analizaron datos de más de 10 000 adolescentes de Estados Unidos. Los que empezaron pronto a leer por gusto rendían mejor en lenguaje y memoria y mostraban menos señales de estrés y depresión. Lo mejor eran unas 12 horas a la semana; más no añadía nada. Es una relación, no una promesa."
+],
+[
+"Recreo al aire libre, la miopía avanza menos",
+"En Taiwán participaron 693 niños de primero de 16 escuelas. Un grupo de escuelas los animó a salir en todos los recreos, hasta 11 horas por semana. Al cabo de un año, su miopía había avanzado menos y el riesgo de un avance rápido fue un 54 % menor. También valían los pasillos y la sombra de los árboles."
+],
+[
+"Comer a menudo en familia va con cosas buenas",
+"Investigadores británicos miraron 41 revisiones a la vez. Los niños que comían más a menudo con su familia solían alimentarse mejor, sentirse mejor e ir mejor en clase. No quedó tan claro si funcionan los programas que animan a comer en familia."
+]
+],
+"hab": [
+[
+"Dormir de 9 a 12 horas",
+"Descansado, la clase entra mejor.",
+"Cuenten hacia atrás desde la hora de levantarse",
+"Incluyan el baño y la mochila",
+"La tele se apaga media hora antes"
+],
+[
+"Salir y moverse cada día",
+"Sudar ayuda a dormir, y la luz, a los ojos.",
+"Primero el parque, luego la tarea",
+"120 minutos al día al aire libre",
+"60 al día de media respirando fuerte"
+],
+[
+"Descansar la vista",
+"Mirar de cerca mucho rato cansa los ojos.",
+"30 minutos leyendo, 10 de descanso",
+"Que ponga el temporizador",
+"De pie, a mirar por la ventana"
+],
+[
+"Cepillarse y abrir la boca",
+"Esas muelas nuevas son para siempre.",
+"Se cepilla; tú miras la del fondo",
+"También con hilo dental",
+"Al dentista cada seis meses"
+],
+[
+"La mochila, por la noche",
+"Por la mañana solo hay que tomarla y salir.",
+"Acuerden: «Después de cenar, la mochila»",
+"Miren el horario y la agenda",
+"¿Se le olvidó algo? Una nota en la mochila"
+],
+[
+"Encargarse de algo en casa",
+"La casa también es cosa suya.",
+"Que elija una, como quitar la mesa",
+"Una semana, y luego ven si cambian",
+"Avisa una vez; no lo hagas por él o ella"
+],
+[
+"Repartir la mesada",
+"Cuando se acaba, aprende a pensar antes.",
+"Tres partes: ahorrar, gastar, dar",
+"¿Quiere algo? Espera tres días",
+"Apuntarlo todo, también los errores"
+],
+[
+"La tarea, después de merendar",
+"Con hora fija no hace falta insistir.",
+"Abrir la agenda y ver qué hay",
+"Decide qué va primero",
+"«Estoy en la cocina. Llámame si no te sale»"
+],
+[
+"Leer un rato por su cuenta",
+"El libro que elige es el que termina.",
+"Cómics, animales, chistes: que elija",
+"15 minutos antes de dormir, sin pantallas",
+"Siéntate al lado con tu libro"
+],
+[
+"Cerrar el libro y contarlo",
+"Si sabe contarlo, lo recuerda de verdad.",
+"«¿Qué fue lo mejor? Cuéntame»",
+"¿Se olvidó? Vuelvan a mirarlo",
+"Escucha hasta el final antes de corregir"
+],
+[
+"Escuchar y luego contestar",
+"Entender primero evita peleas.",
+"Dejar que el otro termine",
+"«¿Quieres decir que empiezas tú?»",
+"Haz lo mismo cuando te habla"
+],
+[
+"Teléfonos fuera de la mesa",
+"Con las manos libres salen las historias.",
+"Elijan dos comidas con todos en casa",
+"Un lugar para los teléfonos; primero el tuyo",
+"Por turnos: algo gracioso de hoy"
+],
+[
+"Decir que te atascaste",
+"Si dices qué cuesta, te pueden ayudar.",
+"«Hasta aquí lo entiendo; esto no»",
+"Pregunta dónde se atascó antes de responder",
+"¿Ya no puede más? Un vaso de agua y se vuelve"
+],
+[
+"Primero, las normas de pantalla",
+"Con reglas claras hay menos gritos al apagar.",
+"Escriban qué, dónde y hasta cuándo",
+"A la hora, apaga por su cuenta",
+"De noche, el teléfono en su lugar"
+],
+[
+"¿Algo va mal? A un adulto",
+"Si sabe a quién contarlo, no carga solo.",
+"Hagan una lista de tres adultos",
+"Primero a un lugar seguro, luego contarlo",
+"También si hacen daño a un compañero"
+]
+]
+},
+{
+"age": "10–12 años",
+"lead": "Planifican ellos, tú escuchas",
+"sub": "Practicar con el tiempo y con el estudio",
+"title": "Esto lo<br>decides tú",
+"story": [
+"«¿Hiciste la tarea?»",
+"«Que sí, que ya lo sé».",
+"Cuelgas la camiseta del equipo en su puerta. Apenas llegas a la sala, te llama.",
+"«¡Me quedan dos problemas y me cambio! ¡El inglés, a la vuelta!»"
+],
+"mean": "Empieza a hacer sus propios planes. Ve pasándole el tiempo, la forma de estudiar y las metas, de una en una.",
+"idea": [
+"Antes lo organizabas tú; ahora se habla. Hace la primera versión y tú das el último vistazo.",
+"Entrégale una tarea completa cada vez, de principio a fin.",
+"Se le olvidará y calculará mal el tiempo. Si no hay peligro, deja que pruebe."
+],
+"res": [
+[
+"Apoyar sus decisiones va con mejores notas",
+"Se reunieron 28 estudios sobre cómo participan los padres en la tarea escolar. Ayudar más o menos veces no tenía una relación clara con las notas. Cuando los padres apoyaban que decidieran cómo hacerla, las notas solían ser mejores."
+],
+[
+"Cerrar el libro gana a releerlo",
+"Una revisión juntó 50 experimentos en aulas reales, con 5374 estudiantes. Al recordar lo aprendido sin mirar, más de la mitad de los resultados mostraron un beneficio medio o grande. Casi todos los estudios son de países occidentales."
+],
+[
+"Quien apunta su avance llega más lejos",
+"Un análisis de 138 estudios y casi 20 000 personas vio que quienes revisan a menudo cómo van alcanzan más sus metas. Escribirlo o enseñárselo a alguien ayudaba más. No eran solo niños."
+],
+[
+"Moverse más no retrasó los estudios",
+"Se reunieron 26 estudios con 10 205 niños de 4 a 13 años. Cuando las escuelas añadieron actividad física, mejoraron un poco las matemáticas, la lectura y la atención en clase. Cada escuela lo hizo a su manera, así que no es una garantía."
+]
+],
+"hab": [
+[
+"De 9 a 12 horas, también el fin de semana",
+"Si el fin de semana se descontrola, el lunes cuesta más.",
+"Acostarse a una hora parecida toda la semana",
+"¿Mañana madruga? Hoy se termina antes",
+"Sin teléfono la última hora"
+],
+[
+"Un deporte que haga sudar",
+"Duerme mejor y hace amigos.",
+"Probar dos o tres y seguir con el que guste",
+"Días fijos, apuntados en el calendario",
+"60 minutos al día de media, respirando fuerte"
+],
+[
+"Prepararse el desayuno",
+"Se cuida por la mañana y aguanta hasta comer.",
+"Decidirlo la noche anterior",
+"Aprender tres cosas, como huevos y tostadas",
+"Llenar su botella de agua antes de salir"
+],
+[
+"¿Cambia tu cuerpo? Pregunta",
+"Altura, regla, voz nueva: si lo sabes, asusta menos.",
+"Los adultos lo explican antes de que pase",
+"Ducha y ropa limpia cada día",
+"¿Te da vergüenza en casa? Al médico o enfermera"
+],
+[
+"Organizar su semana",
+"Si sale mal, aún hay tiempo de arreglarlo.",
+"El domingo, apuntar entrenos y clases",
+"Que ubique la tarea; tú no la cambies aún",
+"El viernes, ver qué costó más de lo previsto"
+],
+[
+"Una labor de casa completa",
+"Así ve cómo funciona una casa.",
+"Elegir una, como lavar la ropa",
+"Separar, lavar, tender y guardar",
+"Hecho está, lo doble como lo doble"
+],
+[
+"Ahorrar para lo que quiere",
+"Ver que crece ayuda a esperar.",
+"Que elija algo que quiera de verdad",
+"Dividir el precio en 20 casillas",
+"Pegarlo donde pase y colorear al ahorrar"
+],
+[
+"Cerrar el libro y decirlo",
+"Lo que no te sale es lo que toca repasar.",
+"Parar tras una o dos páginas",
+"Decirlo en voz alta o en un papel en blanco",
+"Volver y añadir en otro color lo que faltó"
+],
+[
+"Repasar unos días después",
+"Repartido dura más que de una vez.",
+"Mañana, recordar lo aprendido hoy",
+"A los tres días, unas preguntas",
+"El fin de semana, repetir las que falló"
+],
+[
+"Apuntar la pregunta",
+"Querer saber te hace seguir leyendo.",
+"Una nota en esa página",
+"El fin de semana, buscar una o preguntar",
+"Contar en casa lo que descubrió"
+],
+[
+"Hablar claro en los trabajos en grupo",
+"Si se sabe quién hace qué, no hay lío.",
+"«Dibujo el mapa y lo traigo el jueves»",
+"¿No llegas? Avisa el día antes",
+"Dar las gracias a quien ayudó"
+],
+[
+"Si dejan a alguien de lado",
+"Una sola persona puede cambiar las cosas.",
+"No reírse ni reenviarlo",
+"Ir a sentarse a su lado",
+"Le pase a él o a ti, díselo a un adulto"
+],
+[
+"Una línea antes de dormir",
+"En el papel deja de dar vueltas.",
+"¿Quién te ayudó hoy? Apunta su nombre",
+"¿Un mal día? También vale",
+"Es privado; en casa no se lee"
+],
+[
+"Pensar y luego preguntar a la IA",
+"Solo puedes juzgarla si tú también pensaste.",
+"Primero tu idea, aunque sea una línea",
+"Con un adulto, pedirle una sola pista",
+"Mirar antes las normas y la edad mínima"
+],
+[
+"Dirección, escuela y planes: privados",
+"Un desconocido puede deducir dónde estás.",
+"¿Se ve el nombre de la escuela en la foto?",
+"¿Alguien quiere verte? Dilo a un adulto",
+"Nunca ir a solas"
+],
+[
+"Si te piden fotos íntimas",
+"No es culpa tuya. Cuanto antes, mejor.",
+"No enviar ni reenviar",
+"Guarda los mensajes; díselo ya a un adulto",
+"¿Ya la enviaste? También pueden ayudarte"
+]
+]
+},
+{
+"age": "13–15 años",
+"lead": "Un paso atrás, con la luz encendida",
+"sub": "Dormir bien, tener con quién hablar, usar bien las herramientas",
+"title": "La puerta se cerró.<br>Deja la luz",
+"story": [
+"«¿Qué tal hoy?» «Bien». Se cierra la puerta y no paran de sonar mensajes.",
+"Ya recogiste la mesa y estás guardando las sobras cuando la puerta se vuelve a abrir.",
+"«¿Alguien quiere las empanadas que quedan?»"
+],
+"mean": "Cuida dos cosas en estos años: que duerma bien y que tenga con quién hablar. En los estudios, enséñale a pensar antes de preguntar a la IA.",
+"idea": [
+"Controla un poco menos y escucha un poco más. El sueño y la seguridad no se tocan; lo demás se habla.",
+"Pongan las normas juntos y cúmplelas tú también. Si los teléfonos duermen en la sala, duermen todos.",
+"Si dice «bien», no insistas. Cuando hable, escucha hasta el final."
+],
+"res": [
+[
+"Trasnochar tiene que ver con el reloj interno",
+"Una revisión reunió estudios sobre el sueño adolescente. En la pubertad el reloj interno se retrasa y el sueño tarda más en llegar. Pero las clases empiezan temprano: entre semana falta sueño y el fin de semana se recupera. No es solo pereza."
+],
+[
+"Teléfono junto a la cama y dormir poco suelen ir juntos",
+"Un análisis reunió 20 estudios y más de 125 000 niños, de 14,5 años de media. Los que usaban teléfono o tableta al acostarse solían dormir poco y tener sueño de día. Se vio lo mismo aunque el aparato solo estuviera cerca, sin usarlo."
+],
+[
+"Padres cálidos, mejor ánimo al empezar secundaria",
+"Un estudio de Taiwán siguió a 2690 estudiantes de los 12 a los 18 años, más o menos. Los que sentían cariño de sus padres solían tener menos síntomas de depresión al empezar secundaria. Los datos son de 2000 a 2005 y muestran una relación."
+],
+[
+"Una IA que da respuestas: peor nota sin ella",
+"Casi 1000 estudiantes de secundaria en Turquía practicaron matemáticas con IA. Con un chat corriente sacaron un 48 % más al practicar, pero en el examen sin IA, un 17 % menos que quienes no la usaron. Con una IA que daba pistas en vez de respuestas, quedaron casi igual que sin IA."
+]
+],
+"hab": [
+[
+"Dormir de 8 a 10 horas",
+"Sigues mejor las clases y estás más estable.",
+"Si te levantas a las 6:30, dormido a las 22:30",
+"Última hora: ducha, mochila y luz baja",
+"El fin de semana, una o dos horas más basta"
+],
+[
+"Moverte cada semana",
+"Tras un día sentado, cuerpo y mente lo piden.",
+"Busca a alguien que te anime a ir",
+"Ir caminando y jugar un partido cuentan",
+"60 minutos al día de media, respirando fuerte"
+],
+[
+"Comer, aunque vayas con prisa",
+"Con el estómago vacío no entra nada.",
+"¿Clase por la tarde? Decide dónde cenas",
+"Lleva en la mochila algo que llene",
+"En la mesa no se opina del cuerpo de nadie"
+],
+[
+"Si te ofrecen tabaco o alcohol",
+"Con la frase pensada es más fácil decirla.",
+"«No, gracias, ni fumo ni bebo»",
+"Con los vapeadores, igual",
+"Si insisten, te vas"
+],
+[
+"Levantarte por tu cuenta",
+"Nadie tiene que llamarte.",
+"La alarma, donde tengas que levantarte",
+"Acuerda a qué hora pueden tocar la puerta",
+"¿Tres días sin poder? Acuéstate antes"
+],
+[
+"Estudiar con descansos",
+"Con un respiro se aguanta más.",
+"Empieza por lo que más quieras quitarte",
+"Después, un paseo o algo de comer",
+"Decide antes cuánto dura la pausa"
+],
+[
+"Manejar tu dinero",
+"Si sabes adónde va, llega a fin de mes.",
+"Apunta una semana de gastos",
+"Luego el mes; primero comidas y transporte",
+"¿No llegó? Cuenta en casa qué calculaste mal"
+],
+[
+"Practicar en varios días",
+"Dura más que una noche en vela.",
+"Con el libro cerrado, unas preguntas",
+"Repítelas unos días después",
+"Antes del examen, solo lo que aún fallas"
+],
+[
+"Sin avisos, una sola cosa",
+"Con interrupciones se tarda más.",
+"El teléfono, en otro cuarto o en silencio",
+"Decide hasta dónde llegas",
+"En la pausa, contesta todo junto"
+],
+[
+"Una comida para charlar",
+"Hablar de lo pequeño abre lo grande.",
+"Unas comidas por semana sin hablar de notas",
+"Por turnos, cada uno elige tema",
+"Padres: antes, «¿Quieres mi opinión?»"
+],
+[
+"Preguntar antes de tocar",
+"Solo está bien si los dos quieren.",
+"Pregunta antes de tomar la mano o abrazar",
+"Cualquiera puede cambiar de idea",
+"¿No hay un sí claro? Para"
+],
+[
+"¿Con quién puedo hablar?",
+"Decidido ahora, es más fácil un mal día.",
+"¿Tu primera opción? ¿Y si no puede?",
+"El orientador de la escuela también está para ti",
+"¿Piensas en hacerte daño? A un adulto, ya"
+],
+[
+"El teléfono duerme en la sala",
+"Si está lejos, no hay tentación cada noche.",
+"Decidan la hora en familia",
+"Se carga allí; en el cuarto, un despertador",
+"El de los padres, también"
+],
+[
+"Comprobar antes de compartir",
+"Una vez enviado, no vuelve.",
+"¿Quién lo publicó y cuándo?",
+"Busca otra fuente",
+"¿No puedes confirmarlo? No lo envíes"
+],
+[
+"Pensar tú y luego la IA",
+"Si no lo pensaste, en el examen no está.",
+"Escribe primero tu idea",
+"«Dame una pista, no la respuesta»",
+"Cierra el chat y resuelve uno parecido"
+]
+]
+},
+{
+"age": "16–18 años",
+"lead": "Deciden ellos, tú cerca",
+"sub": "Cuidarse y decidir por su cuenta",
+"title": "Próxima parada:<br>eligen ellos",
+"story": [
+"Es la primera vez que compra un boleto por su cuenta. Te pasa el teléfono. «Mamá, ¿miras si es el día correcto?»",
+"Lo tomas y apenas mueves el dedo.",
+"«Solo la fecha. Lo demás ya lo revisé»."
+],
+"mean": "Dentro de poco se irá de casa. Que decida un poco más y se cuide un poco más, contigo cerca.",
+"idea": [
+"Espera a que te pregunte y dilo una sola vez.",
+"Entrégale cosas enteras: comprar boletos, ir al médico, hacer una comida, de principio a fin.",
+"Si se equivoca, nada de «te lo dije». Vean juntos qué hacer la próxima vez."
+],
+"res": [
+[
+"Quien puede decidir suele estar mejor",
+"Un análisis de varias culturas reunió a 126 423 personas. Cuanto más apoyaban los padres las decisiones de sus hijos, mejor solían estar estos; cuanta más presión psicológica usaban, más malestar había. Otro análisis, de 53 estudios, vio que los jóvenes a quienes los padres se lo hacían todo solían confiar menos en su capacidad."
+],
+[
+"Seguros en la cocina a los 18, comen mejor diez años después",
+"En Estados Unidos preguntaron a 1158 jóvenes de 18 a 23 años si sabían cocinar, y diez años después, qué comían. Los que se veían capaces preparaban más comidas con verdura y comían menos comida rápida."
+],
+[
+"Repartir el estudio y ponerse a prueba",
+"Dos investigadores de Australia reunieron 242 estudios sobre diez formas de estudiar. De media, lo mejor fue repartir la práctica en varios días y ponerse a prueba; subrayar y resumir quedaron al final. La mayoría medía la memoria."
+],
+[
+"Ayudar a los pequeños también les sentó bien",
+"En Canadá repartieron al azar en dos grupos a 106 alumnos de unos 15 años. Uno pasó algo más de una hora por semana con niños de primaria, durante unos dos meses. Después, ese grupo tenía de media menos colesterol total y menor índice de masa corporal, sobre todo quienes ganaron más empatía. Eran pocos y hacen falta más estudios."
+]
+],
+"hab": [
+[
+"Dormir también antes del examen",
+"Lo que estudias de madrugada suele olvidarse por la mañana.",
+"Reserva 8–10 horas y luego planea el estudio",
+"La víspera, acuéstate a tu hora",
+"¿No duermes? Levántate un rato y prueba otra vez"
+],
+[
+"Un deporte para después de graduarte",
+"Sin educación física, sigues moviéndote.",
+"Uno que puedas hacer a solas y en cualquier sitio",
+"Ponlo en tu semana",
+"Para los 18, mira las cifras de salud"
+],
+[
+"Ir al médico por tu cuenta",
+"Fuera de casa, tu salud depende de ti.",
+"Pide la cita; lleva tu documento o tarjeta",
+"Apunta los síntomas y lo que tomas",
+"¿Quieres compañía? Pídesela a alguien"
+],
+[
+"Saber cómo vuelves a casa",
+"Tarde y con cansancio se decide peor.",
+"Sin licencia no se maneja; cinturón o casco",
+"Nunca con un conductor que ha bebido",
+"Guarda para un taxi y llama si es tarde"
+],
+[
+"Cocinar una vez por semana",
+"Luego no vivirás de comida para llevar.",
+"Empieza por un plato que te encante",
+"Haz la lista, el presupuesto y la compra",
+"Pregunta por alergias; ojo con el fuego"
+],
+[
+"Aprender una cosa práctica",
+"Mejor saberlo antes de irte.",
+"Lavar ropa, boletos, enviar un paquete: elige",
+"Hazlo entero una vez",
+"El mes que viene, otra"
+],
+[
+"Mirar dos veces antes de pagar",
+"Lo que se paga con prisa sale mal.",
+"Mira el total y si se renueva solo",
+"¿Te meten prisa para transferir? Para",
+"Busca tú el teléfono oficial y llama"
+],
+[
+"Repartir y mezclar el estudio",
+"Las mismas horas, pero dura más.",
+"Desde el examen hacia atrás, mínimo 3 días",
+"Primero preguntas, luego el libro",
+"El domingo, mira qué materia necesita más"
+],
+[
+"Hablar con quien hace ese trabajo",
+"Un día real cuenta más que un folleto.",
+"¿Te interesa un oficio? Busca a alguien",
+"Pregúntale qué hizo ayer",
+"Apunta lo que te gustó y lo que no"
+],
+[
+"Ayudar a alguien cada semana",
+"Si te esperan, te dan ganas de ir.",
+"Un hermano, un club, la biblioteca",
+"La misma hora cada semana",
+"Ve dos veces antes de decidir"
+],
+[
+"¿No llegas? Avisa pronto",
+"Con tiempo, los demás se organizan.",
+"«Hoy no llego. ¿Te sirve mañana al mediodía?»",
+"Y cumple la nueva hora",
+"¿Te pasa mucho? Acepta una cosa menos"
+],
+[
+"La intimidad necesita dos síes",
+"Nadie debe hacerlo solo por agradar.",
+"Pregunta. Si es que no, para",
+"Cualquiera puede parar en cualquier momento",
+"Aun en pareja, tu intimidad es tuya"
+],
+[
+"Tu vida, tu decisión",
+"Ahora cosas pequeñas, con a quién preguntar.",
+"Empieza por algo entero, como el verano",
+"Escribe a qué renuncias en cada opción",
+"¿Dudas? Háblalo con alguien de confianza"
+],
+[
+"Cuando ya no puedes más",
+"Contarlo pronto es mejor que aguantar a solas.",
+"¿Te afecta al día a día? Orientador o médico",
+"¿Piensas en hacerte daño? A un adulto, ya",
+"Si te lo dice un amigo, vayan juntos a pedir ayuda"
+],
+[
+"Decir qué hizo la IA",
+"Al decirlo claro, el trabajo es tuyo.",
+"Primero, las normas del profesor",
+"Ve a las fuentes; no copies sin más",
+"Anota qué es de la IA y qué decidiste tú"
+],
+[
+"¿Qué se encuentra sobre ti?",
+"Quizá lo miren profesores y jefes.",
+"Cierra sesión y mira tu perfil",
+"Pon en privado lo que no quieras enseñar",
+"Revisa lo antiguo cada trimestre"
+]
+]
+}
+],
+"idh": [
+"Qué haces tú",
+"Cómo practicar",
+"Sin prisa"
+]
+}
