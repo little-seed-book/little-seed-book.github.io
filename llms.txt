@@ -64,6 +64,8 @@ Updated 2026-12-29. General parenting information, not medical advice.
 
 - [English](https://little-seed-book.github.io/little-seed-take-your-time-en.pdf)
 - [繁體中文](https://little-seed-book.github.io/little-seed-take-your-time-zh.pdf)
+- [日本語](https://little-seed-book.github.io/little-seed-take-your-time-ja.pdf)
+- [Español](https://little-seed-book.github.io/little-seed-take-your-time-es.pdf)
 
 ## Optional
 

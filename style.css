@@ -45,3 +45,4 @@ footer{border-top:2px solid var(--rule);font-size:15px}footer p+p{margin-top:8px
 @media print{.top,.ages,.dl,.pn,.noprint,.skip{display:none!important}.h{break-inside:avoid}body{font-size:12pt}.band{padding:12px 0}.soft{background:none}}
 .sum{columns:2 230px;column-gap:34px}.band .in>h2+p+.filter,.filter{margin-top:16px}.mini{height:34px}.card .sd{height:92px}
 @media(max-width:560px){table{min-width:0;font-size:15px;line-height:1.55}tbody th{white-space:normal}th,td{padding-right:9px}td .src{white-space:normal}}
+.ol{font-size:15px}.dl .ol a{color:#fff}h1,h2,h3{word-break:auto-phrase}
