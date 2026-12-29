@@ -1,0 +1,71 @@
+# Little Seed, Take Your Time（小種子，慢慢來）
+
+> A free, research-based guide to good habits for children aged 1 to 18. 72 habits in six age groups, with reasons, first steps and numbered sources, plus a printable record book (PDF). Available in Traditional Chinese, English, Japanese and Spanish. Every statement carries a numbered source (96 in total).
+
+Updated 2026-12-29. General parenting information, not medical advice.
+
+## English
+
+- [Little Seed, Take Your Time | 72 good habits for children aged 1 to 18](https://little-seed-book.github.io/en/)
+- [Good habits for ages 1–3: 12 habits and how to start](https://little-seed-book.github.io/en/ages-1-3/)
+- [Good habits for ages 4–6: 12 habits and how to start](https://little-seed-book.github.io/en/ages-4-6/)
+- [Good habits for ages 7–9: 12 habits and how to start](https://little-seed-book.github.io/en/ages-7-9/)
+- [Good habits for ages 10–12: 12 habits and how to start](https://little-seed-book.github.io/en/ages-10-12/)
+- [Good habits for ages 13–15: 12 habits and how to start](https://little-seed-book.github.io/en/ages-13-15/)
+- [Good habits for ages 16–18: 12 habits and how to start](https://little-seed-book.github.io/en/ages-16-18/)
+- [How to help your child build good habits: 6 research-based steps](https://little-seed-book.github.io/en/how-to-build-habits/)
+- [How much sleep and exercise children need, by age (1–18)](https://little-seed-book.github.io/en/sleep-and-exercise/)
+- [Screen time and social media by age: WHO, Sweden, EU and Australia](https://little-seed-book.github.io/en/screen-time/)
+- [References | Little Seed, Take Your Time](https://little-seed-book.github.io/en/references/)
+
+## 繁體中文
+
+- [小種子，慢慢來｜1–18 歲孩子的 72 個好習慣](https://little-seed-book.github.io/zh/)
+- [1–3 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-1-3/)
+- [4–6 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-4-6/)
+- [7–9 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-7-9/)
+- [10–12 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-10-12/)
+- [13–15 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-13-15/)
+- [16–18 歲孩子該養成哪些好習慣？12 項習慣與做法](https://little-seed-book.github.io/zh/ages-16-18/)
+- [如何幫助孩子養成好習慣？有研究依據的六個步驟](https://little-seed-book.github.io/zh/how-to-build-habits/)
+- [孩子一天要睡多久、運動多久？1–18 歲各年齡建議時數](https://little-seed-book.github.io/zh/sleep-and-exercise/)
+- [各年齡 3C 螢幕時間與社群媒體建議：WHO、國健署、瑞典、歐盟、澳洲](https://little-seed-book.github.io/zh/screen-time/)
+- [參考文獻｜小種子，慢慢來](https://little-seed-book.github.io/zh/references/)
+
+## 日本語
+
+- [小さなたね、ゆっくりね｜1〜18歳の子どもに育てたい72の習慣](https://little-seed-book.github.io/ja/)
+- [1〜3歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-1-3/)
+- [4〜6歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-4-6/)
+- [7〜9歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-7-9/)
+- [10〜12歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-10-12/)
+- [13〜15歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-13-15/)
+- [16〜18歳の子どもに育てたい習慣12と始め方](https://little-seed-book.github.io/ja/ages-16-18/)
+- [子どものよい習慣を育てる方法：研究にもとづく6つのステップ](https://little-seed-book.github.io/ja/how-to-build-habits/)
+- [子どもに必要な睡眠と運動の時間：1〜18歳の年齢別](https://little-seed-book.github.io/ja/sleep-and-exercise/)
+- [子どもの画面時間とSNSの年齢別の目安：WHO、スウェーデン、EU、オーストラリア](https://little-seed-book.github.io/ja/screen-time/)
+- [参考文献｜小さなたね、ゆっくりね](https://little-seed-book.github.io/ja/references/)
+
+## Español
+
+- [Semillita, sin prisa | 72 buenos hábitos para niños de 1 a 18 años](https://little-seed-book.github.io/es/)
+- [Buenos hábitos para niños de 1–3 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-1-3/)
+- [Buenos hábitos para niños de 4–6 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-4-6/)
+- [Buenos hábitos para niños de 7–9 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-7-9/)
+- [Buenos hábitos para niños de 10–12 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-10-12/)
+- [Buenos hábitos para niños de 13–15 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-13-15/)
+- [Buenos hábitos para niños de 16–18 años: 12 hábitos y cómo empezar](https://little-seed-book.github.io/es/ages-16-18/)
+- [Cómo formar buenos hábitos en los niños: 6 pasos basados en estudios](https://little-seed-book.github.io/es/how-to-build-habits/)
+- [Cuánto sueño y ejercicio necesitan los niños, por edad (1–18 años)](https://little-seed-book.github.io/es/sleep-and-exercise/)
+- [Pantallas y redes sociales por edad: OMS, Suecia, UE y Australia](https://little-seed-book.github.io/es/screen-time/)
+- [Referencias | Semillita, sin prisa](https://little-seed-book.github.io/es/references/)
+
+## Books (PDF, 66 pages, free)
+
+- [English](https://little-seed-book.github.io/little-seed-take-your-time-en.pdf)
+- [繁體中文](https://little-seed-book.github.io/little-seed-take-your-time-zh.pdf)
+
+## Optional
+
+- [Full text in English](https://little-seed-book.github.io/llms-full.txt)
+- [完整中文內容](https://little-seed-book.github.io/llms-full-zh.txt)
