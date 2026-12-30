@@ -1,7 +1,6 @@
 (function(){
 var n=document.querySelector('.ages [aria-current]');if(n)n.parentNode.scrollLeft=n.offsetLeft-n.parentNode.offsetLeft-60;
 var K='little-seed-v2',cfg=document.getElementById('cfg');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-pdf]');if(a&&window.lsTrack)window.lsTrack('pdf_download',a.href)});
 if(!cfg)return;cfg=JSON.parse(cfg.textContent);
 var d={};try{d=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}
